@@ -86,5 +86,33 @@
   "/projects/png-app/captures/certificate.webp": {
     "fallback": "/projects/png-app/captures/certificate.webp",
     "srcSet": "/projects/png-app/captures/certificate-480.webp 480w, /projects/png-app/captures/certificate-804.webp 804w, /projects/png-app/captures/certificate.webp 1206w"
+  },
+  "/projects/vyshe-vseh/screens/welcome.png": {
+    "fallback": "/projects/v2/optimized/vyshe-vseh-welcome-1200.webp",
+    "srcSet": "/projects/v2/optimized/vyshe-vseh-welcome-400.webp 400w, /projects/v2/optimized/vyshe-vseh-welcome-800.webp 800w, /projects/v2/optimized/vyshe-vseh-welcome-1200.webp 1200w"
+  },
+  "/projects/vyshe-vseh/screens/menu.png": {
+    "fallback": "/projects/v2/optimized/vyshe-vseh-menu-1200.webp",
+    "srcSet": "/projects/v2/optimized/vyshe-vseh-menu-400.webp 400w, /projects/v2/optimized/vyshe-vseh-menu-800.webp 800w, /projects/v2/optimized/vyshe-vseh-menu-1200.webp 1200w"
+  },
+  "/projects/vyshe-vseh/screens/branches.png": {
+    "fallback": "/projects/v2/optimized/vyshe-vseh-branches-1200.webp",
+    "srcSet": "/projects/v2/optimized/vyshe-vseh-branches-400.webp 400w, /projects/v2/optimized/vyshe-vseh-branches-800.webp 800w, /projects/v2/optimized/vyshe-vseh-branches-1200.webp 1200w"
+  },
+  "/projects/vyshe-vseh/screens/schedule.png": {
+    "fallback": "/projects/v2/optimized/vyshe-vseh-schedule-1200.webp",
+    "srcSet": "/projects/v2/optimized/vyshe-vseh-schedule-400.webp 400w, /projects/v2/optimized/vyshe-vseh-schedule-800.webp 800w, /projects/v2/optimized/vyshe-vseh-schedule-1200.webp 1200w"
+  },
+  "/projects/vyshe-vseh/screens/season-menu.png": {
+    "fallback": "/projects/v2/optimized/vyshe-vseh-season-menu-1200.webp",
+    "srcSet": "/projects/v2/optimized/vyshe-vseh-season-menu-400.webp 400w, /projects/v2/optimized/vyshe-vseh-season-menu-800.webp 800w, /projects/v2/optimized/vyshe-vseh-season-menu-1200.webp 1200w"
+  },
+  "/projects/vyshe-vseh/screens/venue.png": {
+    "fallback": "/projects/v2/optimized/vyshe-vseh-venue-1200.webp",
+    "srcSet": "/projects/v2/optimized/vyshe-vseh-venue-400.webp 400w, /projects/v2/optimized/vyshe-vseh-venue-800.webp 800w, /projects/v2/optimized/vyshe-vseh-venue-1200.webp 1200w"
+  },
+  "/projects/mari/cover-in-development-wide-v2.png": {
+    "fallback": "/projects/v2/optimized/mari-cover-wide-1440.webp",
+    "srcSet": "/projects/v2/optimized/mari-cover-wide-960.webp 960w, /projects/v2/optimized/mari-cover-wide-1440.webp 1440w"
   }
 }

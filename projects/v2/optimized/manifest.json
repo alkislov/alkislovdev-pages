@@ -150,6 +150,259 @@
       "fallback": "/projects/v2/optimized/beri-camera-1122.webp",
       "srcSet": "/projects/v2/optimized/beri-camera-480.webp 480w, /projects/v2/optimized/beri-camera-960.webp 960w, /projects/v2/optimized/beri-camera-1122.webp 1122w"
     },
+    "/projects/vyshe-vseh/screens/welcome.png": {
+      "original": {
+        "width": 1206,
+        "height": 2622,
+        "bytes": 2352287,
+        "sha256": "d6e90d142866acab4d8f873677aa30cf28e14d362da3755ad6a1115c2dee7297"
+      },
+      "input": {
+        "src": "/projects/vyshe-vseh/screens/welcome.png",
+        "width": 1206,
+        "height": 2622,
+        "sha256": "d6e90d142866acab4d8f873677aa30cf28e14d362da3755ad6a1115c2dee7297"
+      },
+      "quality": 84,
+      "variants": [
+        {
+          "src": "/projects/v2/optimized/vyshe-vseh-welcome-400.webp",
+          "width": 400,
+          "height": 870,
+          "bytes": 55162
+        },
+        {
+          "src": "/projects/v2/optimized/vyshe-vseh-welcome-800.webp",
+          "width": 800,
+          "height": 1739,
+          "bytes": 119958
+        },
+        {
+          "src": "/projects/v2/optimized/vyshe-vseh-welcome-1200.webp",
+          "width": 1200,
+          "height": 2609,
+          "bytes": 183142
+        }
+      ],
+      "fallback": "/projects/v2/optimized/vyshe-vseh-welcome-1200.webp",
+      "srcSet": "/projects/v2/optimized/vyshe-vseh-welcome-400.webp 400w, /projects/v2/optimized/vyshe-vseh-welcome-800.webp 800w, /projects/v2/optimized/vyshe-vseh-welcome-1200.webp 1200w"
+    },
+    "/projects/vyshe-vseh/screens/menu.png": {
+      "original": {
+        "width": 1206,
+        "height": 2622,
+        "bytes": 3166804,
+        "sha256": "8d69c81ba2e59e059e248bce7de33aa11854210c77bbc1717a9b8af6c09a4c87"
+      },
+      "input": {
+        "src": "/projects/vyshe-vseh/screens/menu.png",
+        "width": 1206,
+        "height": 2622,
+        "sha256": "8d69c81ba2e59e059e248bce7de33aa11854210c77bbc1717a9b8af6c09a4c87"
+      },
+      "quality": 84,
+      "variants": [
+        {
+          "src": "/projects/v2/optimized/vyshe-vseh-menu-400.webp",
+          "width": 400,
+          "height": 870,
+          "bytes": 46406
+        },
+        {
+          "src": "/projects/v2/optimized/vyshe-vseh-menu-800.webp",
+          "width": 800,
+          "height": 1739,
+          "bytes": 104828
+        },
+        {
+          "src": "/projects/v2/optimized/vyshe-vseh-menu-1200.webp",
+          "width": 1200,
+          "height": 2609,
+          "bytes": 162540
+        }
+      ],
+      "fallback": "/projects/v2/optimized/vyshe-vseh-menu-1200.webp",
+      "srcSet": "/projects/v2/optimized/vyshe-vseh-menu-400.webp 400w, /projects/v2/optimized/vyshe-vseh-menu-800.webp 800w, /projects/v2/optimized/vyshe-vseh-menu-1200.webp 1200w"
+    },
+    "/projects/vyshe-vseh/screens/branches.png": {
+      "original": {
+        "width": 1206,
+        "height": 2622,
+        "bytes": 3954947,
+        "sha256": "cee7d48feb08ab80a8d74cbf5eb701acc3518abf53c41e0470da21548b08087c"
+      },
+      "input": {
+        "src": "/projects/vyshe-vseh/screens/branches.png",
+        "width": 1206,
+        "height": 2622,
+        "sha256": "cee7d48feb08ab80a8d74cbf5eb701acc3518abf53c41e0470da21548b08087c"
+      },
+      "quality": 84,
+      "variants": [
+        {
+          "src": "/projects/v2/optimized/vyshe-vseh-branches-400.webp",
+          "width": 400,
+          "height": 870,
+          "bytes": 47500
+        },
+        {
+          "src": "/projects/v2/optimized/vyshe-vseh-branches-800.webp",
+          "width": 800,
+          "height": 1739,
+          "bytes": 114428
+        },
+        {
+          "src": "/projects/v2/optimized/vyshe-vseh-branches-1200.webp",
+          "width": 1200,
+          "height": 2609,
+          "bytes": 173810
+        }
+      ],
+      "fallback": "/projects/v2/optimized/vyshe-vseh-branches-1200.webp",
+      "srcSet": "/projects/v2/optimized/vyshe-vseh-branches-400.webp 400w, /projects/v2/optimized/vyshe-vseh-branches-800.webp 800w, /projects/v2/optimized/vyshe-vseh-branches-1200.webp 1200w"
+    },
+    "/projects/vyshe-vseh/screens/schedule.png": {
+      "original": {
+        "width": 1206,
+        "height": 2622,
+        "bytes": 2226743,
+        "sha256": "f378326e27d75e5731506844afef0e7826e4e5c7af19b86834d700d3bf2dbcc6"
+      },
+      "input": {
+        "src": "/projects/vyshe-vseh/screens/schedule.png",
+        "width": 1206,
+        "height": 2622,
+        "sha256": "f378326e27d75e5731506844afef0e7826e4e5c7af19b86834d700d3bf2dbcc6"
+      },
+      "quality": 84,
+      "variants": [
+        {
+          "src": "/projects/v2/optimized/vyshe-vseh-schedule-400.webp",
+          "width": 400,
+          "height": 870,
+          "bytes": 49128
+        },
+        {
+          "src": "/projects/v2/optimized/vyshe-vseh-schedule-800.webp",
+          "width": 800,
+          "height": 1739,
+          "bytes": 109932
+        },
+        {
+          "src": "/projects/v2/optimized/vyshe-vseh-schedule-1200.webp",
+          "width": 1200,
+          "height": 2609,
+          "bytes": 170240
+        }
+      ],
+      "fallback": "/projects/v2/optimized/vyshe-vseh-schedule-1200.webp",
+      "srcSet": "/projects/v2/optimized/vyshe-vseh-schedule-400.webp 400w, /projects/v2/optimized/vyshe-vseh-schedule-800.webp 800w, /projects/v2/optimized/vyshe-vseh-schedule-1200.webp 1200w"
+    },
+    "/projects/vyshe-vseh/screens/season-menu.png": {
+      "original": {
+        "width": 1206,
+        "height": 2622,
+        "bytes": 4481605,
+        "sha256": "30942d62225d76f2f61908602fabc1cd382498b452058af28a6a0971155fbc4f"
+      },
+      "input": {
+        "src": "/projects/vyshe-vseh/screens/season-menu.png",
+        "width": 1206,
+        "height": 2622,
+        "sha256": "30942d62225d76f2f61908602fabc1cd382498b452058af28a6a0971155fbc4f"
+      },
+      "quality": 84,
+      "variants": [
+        {
+          "src": "/projects/v2/optimized/vyshe-vseh-season-menu-400.webp",
+          "width": 400,
+          "height": 870,
+          "bytes": 36582
+        },
+        {
+          "src": "/projects/v2/optimized/vyshe-vseh-season-menu-800.webp",
+          "width": 800,
+          "height": 1739,
+          "bytes": 82540
+        },
+        {
+          "src": "/projects/v2/optimized/vyshe-vseh-season-menu-1200.webp",
+          "width": 1200,
+          "height": 2609,
+          "bytes": 127372
+        }
+      ],
+      "fallback": "/projects/v2/optimized/vyshe-vseh-season-menu-1200.webp",
+      "srcSet": "/projects/v2/optimized/vyshe-vseh-season-menu-400.webp 400w, /projects/v2/optimized/vyshe-vseh-season-menu-800.webp 800w, /projects/v2/optimized/vyshe-vseh-season-menu-1200.webp 1200w"
+    },
+    "/projects/vyshe-vseh/screens/venue.png": {
+      "original": {
+        "width": 1206,
+        "height": 2622,
+        "bytes": 4055317,
+        "sha256": "8ae7bb933550df753a3a7aacbf4572e1a8d129f119c2f9ff6264782b0bc9d7f0"
+      },
+      "input": {
+        "src": "/projects/vyshe-vseh/screens/venue.png",
+        "width": 1206,
+        "height": 2622,
+        "sha256": "8ae7bb933550df753a3a7aacbf4572e1a8d129f119c2f9ff6264782b0bc9d7f0"
+      },
+      "quality": 84,
+      "variants": [
+        {
+          "src": "/projects/v2/optimized/vyshe-vseh-venue-400.webp",
+          "width": 400,
+          "height": 870,
+          "bytes": 53454
+        },
+        {
+          "src": "/projects/v2/optimized/vyshe-vseh-venue-800.webp",
+          "width": 800,
+          "height": 1739,
+          "bytes": 135274
+        },
+        {
+          "src": "/projects/v2/optimized/vyshe-vseh-venue-1200.webp",
+          "width": 1200,
+          "height": 2609,
+          "bytes": 219160
+        }
+      ],
+      "fallback": "/projects/v2/optimized/vyshe-vseh-venue-1200.webp",
+      "srcSet": "/projects/v2/optimized/vyshe-vseh-venue-400.webp 400w, /projects/v2/optimized/vyshe-vseh-venue-800.webp 800w, /projects/v2/optimized/vyshe-vseh-venue-1200.webp 1200w"
+    },
+    "/projects/mari/cover-in-development-wide-v2.png": {
+      "original": {
+        "width": 2172,
+        "height": 724,
+        "bytes": 1270679,
+        "sha256": "f11e7f2740b6b056993e21c4cf32262112cbc5021f7ddbae1a443dca357b4430"
+      },
+      "input": {
+        "src": "/projects/mari/cover-in-development-wide-v2.png",
+        "width": 2172,
+        "height": 724,
+        "sha256": "f11e7f2740b6b056993e21c4cf32262112cbc5021f7ddbae1a443dca357b4430"
+      },
+      "quality": 86,
+      "variants": [
+        {
+          "src": "/projects/v2/optimized/mari-cover-wide-960.webp",
+          "width": 960,
+          "height": 320,
+          "bytes": 15126
+        },
+        {
+          "src": "/projects/v2/optimized/mari-cover-wide-1440.webp",
+          "width": 1440,
+          "height": 480,
+          "bytes": 25452
+        }
+      ],
+      "fallback": "/projects/v2/optimized/mari-cover-wide-1440.webp",
+      "srcSet": "/projects/v2/optimized/mari-cover-wide-960.webp 960w, /projects/v2/optimized/mari-cover-wide-1440.webp 1440w"
+    },
     "/tool-icons/xcode.png": {
       "original": {
         "width": 512,
@@ -253,9 +506,9 @@
   },
   "derived": {},
   "totals": {
-    "originalBytes": 4982876,
-    "fallbackBytes": 941248,
-    "generatedBytes": 1721400,
-    "fallbackReductionPercent": 81.1
+    "originalBytes": 26491258,
+    "fallbackBytes": 2002964,
+    "generatedBytes": 3753434,
+    "fallbackReductionPercent": 92.4
   }
 }
