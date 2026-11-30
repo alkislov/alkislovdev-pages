@@ -18,6 +18,12 @@
       "quality": 94,
       "variants": [
         {
+          "src": "/projects/v2/optimized/portrait-white-soft-blue-96.webp",
+          "width": 96,
+          "height": 171,
+          "bytes": 4050
+        },
+        {
           "src": "/projects/v2/optimized/portrait-white-soft-blue-480.webp",
           "width": 480,
           "height": 853,
@@ -31,7 +37,7 @@
         }
       ],
       "fallback": "/projects/v2/optimized/portrait-white-soft-blue-941.webp",
-      "srcSet": "/projects/v2/optimized/portrait-white-soft-blue-480.webp 480w, /projects/v2/optimized/portrait-white-soft-blue-941.webp 941w"
+      "srcSet": "/projects/v2/optimized/portrait-white-soft-blue-96.webp 96w, /projects/v2/optimized/portrait-white-soft-blue-480.webp 480w, /projects/v2/optimized/portrait-white-soft-blue-941.webp 941w"
     },
     "/projects/v2/portrait-white-extended-blue.png": {
       "original": {
@@ -892,7 +898,7 @@
   "totals": {
     "originalBytes": 27982574,
     "fallbackBytes": 2551046,
-    "generatedBytes": 4664882,
+    "generatedBytes": 4668932,
     "fallbackReductionPercent": 90.9
   }
 }

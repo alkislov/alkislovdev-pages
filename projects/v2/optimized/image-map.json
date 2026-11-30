@@ -1,7 +1,7 @@
 {
   "/projects/v2/portrait-white-soft-blue.png": {
     "fallback": "/projects/v2/optimized/portrait-white-soft-blue-941.webp",
-    "srcSet": "/projects/v2/optimized/portrait-white-soft-blue-480.webp 480w, /projects/v2/optimized/portrait-white-soft-blue-941.webp 941w"
+    "srcSet": "/projects/v2/optimized/portrait-white-soft-blue-96.webp 96w, /projects/v2/optimized/portrait-white-soft-blue-480.webp 480w, /projects/v2/optimized/portrait-white-soft-blue-941.webp 941w"
   },
   "/projects/v2/portrait-white-extended-blue.png": {
     "fallback": "/projects/v2/optimized/portrait-white-extended-blue-701.webp",
