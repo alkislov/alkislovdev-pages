@@ -114,5 +114,53 @@
   "/projects/mari/cover-in-development-wide-v2.png": {
     "fallback": "/projects/v2/optimized/mari-cover-wide-1440.webp",
     "srcSet": "/projects/v2/optimized/mari-cover-wide-960.webp 960w, /projects/v2/optimized/mari-cover-wide-1440.webp 1440w"
+  },
+  "/projects/png-app/studio/print-merch-workshop-wide.webp": {
+    "fallback": "/projects/v2/optimized/png-app-studio-wide-1586.webp",
+    "srcSet": "/projects/v2/optimized/png-app-studio-wide-800.webp 800w, /projects/v2/optimized/png-app-studio-wide-1200.webp 1200w, /projects/v2/optimized/png-app-studio-wide-1586.webp 1586w"
+  },
+  "/projects/png-app/studio/print-merch-workshop-mobile.webp": {
+    "fallback": "/projects/v2/optimized/png-app-studio-mobile-1254.webp",
+    "srcSet": "/projects/v2/optimized/png-app-studio-mobile-640.webp 640w, /projects/v2/optimized/png-app-studio-mobile-960.webp 960w, /projects/v2/optimized/png-app-studio-mobile-1254.webp 1254w"
+  },
+  "/projects/png-app/constructor/sleeve.webp": {
+    "fallback": "/projects/v2/optimized/png-app-constructor-sleeve-804.webp",
+    "srcSet": "/projects/v2/optimized/png-app-constructor-sleeve-480.webp 480w, /projects/v2/optimized/png-app-constructor-sleeve-804.webp 804w"
+  },
+  "/projects/png-app/constructor/add-menu.webp": {
+    "fallback": "/projects/v2/optimized/png-app-constructor-add-menu-804.webp",
+    "srcSet": "/projects/v2/optimized/png-app-constructor-add-menu-480.webp 480w, /projects/v2/optimized/png-app-constructor-add-menu-804.webp 804w"
+  },
+  "/projects/png-app/constructor/image-add.webp": {
+    "fallback": "/projects/v2/optimized/png-app-constructor-image-add-804.webp",
+    "srcSet": "/projects/v2/optimized/png-app-constructor-image-add-480.webp 480w, /projects/v2/optimized/png-app-constructor-image-add-804.webp 804w"
+  },
+  "/projects/png-app/constructor/image-crop-v2.webp": {
+    "fallback": "/projects/v2/optimized/png-app-constructor-image-crop-v2-804.webp",
+    "srcSet": "/projects/v2/optimized/png-app-constructor-image-crop-v2-480.webp 480w, /projects/v2/optimized/png-app-constructor-image-crop-v2-804.webp 804w"
+  },
+  "/projects/png-app/constructor/image-enhance-v2.webp": {
+    "fallback": "/projects/v2/optimized/png-app-constructor-image-enhance-v2-804.webp",
+    "srcSet": "/projects/v2/optimized/png-app-constructor-image-enhance-v2-480.webp 480w, /projects/v2/optimized/png-app-constructor-image-enhance-v2-804.webp 804w"
+  },
+  "/projects/png-app/constructor/preview-trend-export-4.webp": {
+    "fallback": "/projects/v2/optimized/png-app-constructor-preview-1200.webp",
+    "srcSet": "/projects/v2/optimized/png-app-constructor-preview-640.webp 640w, /projects/v2/optimized/png-app-constructor-preview-1200.webp 1200w"
+  },
+  "/projects/png-app/captures/admin.webp": {
+    "fallback": "/projects/v2/optimized/png-app-admin-overview-1200.webp",
+    "srcSet": "/projects/v2/optimized/png-app-admin-overview-800.webp 800w, /projects/v2/optimized/png-app-admin-overview-1200.webp 1200w"
+  },
+  "/projects/png-app/admin/orders.webp": {
+    "fallback": "/projects/v2/optimized/png-app-admin-orders-1200.webp",
+    "srcSet": "/projects/v2/optimized/png-app-admin-orders-800.webp 800w, /projects/v2/optimized/png-app-admin-orders-1200.webp 1200w"
+  },
+  "/projects/png-app/admin/production.webp": {
+    "fallback": "/projects/v2/optimized/png-app-admin-production-1200.webp",
+    "srcSet": "/projects/v2/optimized/png-app-admin-production-800.webp 800w, /projects/v2/optimized/png-app-admin-production-1200.webp 1200w"
+  },
+  "/projects/png-app/admin/analytics.webp": {
+    "fallback": "/projects/v2/optimized/png-app-admin-analytics-1200.webp",
+    "srcSet": "/projects/v2/optimized/png-app-admin-analytics-800.webp 800w, /projects/v2/optimized/png-app-admin-analytics-1200.webp 1200w"
   }
 }

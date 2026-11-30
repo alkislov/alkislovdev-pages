@@ -372,6 +372,390 @@
       "fallback": "/projects/v2/optimized/vyshe-vseh-venue-1200.webp",
       "srcSet": "/projects/v2/optimized/vyshe-vseh-venue-400.webp 400w, /projects/v2/optimized/vyshe-vseh-venue-800.webp 800w, /projects/v2/optimized/vyshe-vseh-venue-1200.webp 1200w"
     },
+    "/projects/png-app/studio/print-merch-workshop-wide.webp": {
+      "original": {
+        "width": 1586,
+        "height": 992,
+        "bytes": 150770,
+        "sha256": "a1a767f342b177a7aff1df454bcbbae8c159322ea4ca1d0d4b227b92122e91da"
+      },
+      "input": {
+        "src": "/projects/png-app/studio/print-merch-workshop-wide.webp",
+        "width": 1586,
+        "height": 992,
+        "sha256": "a1a767f342b177a7aff1df454bcbbae8c159322ea4ca1d0d4b227b92122e91da"
+      },
+      "quality": 80,
+      "variants": [
+        {
+          "src": "/projects/v2/optimized/png-app-studio-wide-800.webp",
+          "width": 800,
+          "height": 500,
+          "bytes": 21636
+        },
+        {
+          "src": "/projects/v2/optimized/png-app-studio-wide-1200.webp",
+          "width": 1200,
+          "height": 751,
+          "bytes": 35752
+        },
+        {
+          "src": "/projects/v2/optimized/png-app-studio-wide-1586.webp",
+          "width": 1586,
+          "height": 992,
+          "bytes": 54698
+        }
+      ],
+      "fallback": "/projects/v2/optimized/png-app-studio-wide-1586.webp",
+      "srcSet": "/projects/v2/optimized/png-app-studio-wide-800.webp 800w, /projects/v2/optimized/png-app-studio-wide-1200.webp 1200w, /projects/v2/optimized/png-app-studio-wide-1586.webp 1586w"
+    },
+    "/projects/png-app/studio/print-merch-workshop-mobile.webp": {
+      "original": {
+        "width": 1254,
+        "height": 1254,
+        "bytes": 256422,
+        "sha256": "6f11177972b1d5bad77dcd7fa4378fb9d24e0fbbe9ff48226488a5157708f84b"
+      },
+      "input": {
+        "src": "/projects/png-app/studio/print-merch-workshop-mobile.webp",
+        "width": 1254,
+        "height": 1254,
+        "sha256": "6f11177972b1d5bad77dcd7fa4378fb9d24e0fbbe9ff48226488a5157708f84b"
+      },
+      "quality": 78,
+      "variants": [
+        {
+          "src": "/projects/v2/optimized/png-app-studio-mobile-640.webp",
+          "width": 640,
+          "height": 640,
+          "bytes": 28232
+        },
+        {
+          "src": "/projects/v2/optimized/png-app-studio-mobile-960.webp",
+          "width": 960,
+          "height": 960,
+          "bytes": 53094
+        },
+        {
+          "src": "/projects/v2/optimized/png-app-studio-mobile-1254.webp",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 89934
+        }
+      ],
+      "fallback": "/projects/v2/optimized/png-app-studio-mobile-1254.webp",
+      "srcSet": "/projects/v2/optimized/png-app-studio-mobile-640.webp 640w, /projects/v2/optimized/png-app-studio-mobile-960.webp 960w, /projects/v2/optimized/png-app-studio-mobile-1254.webp 1254w"
+    },
+    "/projects/png-app/constructor/sleeve.webp": {
+      "original": {
+        "width": 1206,
+        "height": 2622,
+        "bytes": 103150,
+        "sha256": "68c45625c80564b27eca0e10b7005fdd582aec08a5ef357d77aa364301a7a521"
+      },
+      "input": {
+        "src": "/projects/png-app/constructor/sleeve.webp",
+        "width": 1206,
+        "height": 2622,
+        "sha256": "68c45625c80564b27eca0e10b7005fdd582aec08a5ef357d77aa364301a7a521"
+      },
+      "quality": 82,
+      "variants": [
+        {
+          "src": "/projects/v2/optimized/png-app-constructor-sleeve-480.webp",
+          "width": 480,
+          "height": 1044,
+          "bytes": 21452
+        },
+        {
+          "src": "/projects/v2/optimized/png-app-constructor-sleeve-804.webp",
+          "width": 804,
+          "height": 1748,
+          "bytes": 36912
+        }
+      ],
+      "fallback": "/projects/v2/optimized/png-app-constructor-sleeve-804.webp",
+      "srcSet": "/projects/v2/optimized/png-app-constructor-sleeve-480.webp 480w, /projects/v2/optimized/png-app-constructor-sleeve-804.webp 804w"
+    },
+    "/projects/png-app/constructor/add-menu.webp": {
+      "original": {
+        "width": 1206,
+        "height": 2622,
+        "bytes": 104232,
+        "sha256": "ff4d78ae41f4a662f8c96b3c261cf4dd00b816d5aa7ff683b381d00d43dea0f3"
+      },
+      "input": {
+        "src": "/projects/png-app/constructor/add-menu.webp",
+        "width": 1206,
+        "height": 2622,
+        "sha256": "ff4d78ae41f4a662f8c96b3c261cf4dd00b816d5aa7ff683b381d00d43dea0f3"
+      },
+      "quality": 82,
+      "variants": [
+        {
+          "src": "/projects/v2/optimized/png-app-constructor-add-menu-480.webp",
+          "width": 480,
+          "height": 1044,
+          "bytes": 21120
+        },
+        {
+          "src": "/projects/v2/optimized/png-app-constructor-add-menu-804.webp",
+          "width": 804,
+          "height": 1748,
+          "bytes": 36786
+        }
+      ],
+      "fallback": "/projects/v2/optimized/png-app-constructor-add-menu-804.webp",
+      "srcSet": "/projects/v2/optimized/png-app-constructor-add-menu-480.webp 480w, /projects/v2/optimized/png-app-constructor-add-menu-804.webp 804w"
+    },
+    "/projects/png-app/constructor/image-add.webp": {
+      "original": {
+        "width": 1206,
+        "height": 2622,
+        "bytes": 85700,
+        "sha256": "e28e6fb565e6f9a391cf0bd8ceb1095e5b4fcc962c11efddd68102c6413e3bcb"
+      },
+      "input": {
+        "src": "/projects/png-app/constructor/image-add.webp",
+        "width": 1206,
+        "height": 2622,
+        "sha256": "e28e6fb565e6f9a391cf0bd8ceb1095e5b4fcc962c11efddd68102c6413e3bcb"
+      },
+      "quality": 82,
+      "variants": [
+        {
+          "src": "/projects/v2/optimized/png-app-constructor-image-add-480.webp",
+          "width": 480,
+          "height": 1044,
+          "bytes": 17280
+        },
+        {
+          "src": "/projects/v2/optimized/png-app-constructor-image-add-804.webp",
+          "width": 804,
+          "height": 1748,
+          "bytes": 30782
+        }
+      ],
+      "fallback": "/projects/v2/optimized/png-app-constructor-image-add-804.webp",
+      "srcSet": "/projects/v2/optimized/png-app-constructor-image-add-480.webp 480w, /projects/v2/optimized/png-app-constructor-image-add-804.webp 804w"
+    },
+    "/projects/png-app/constructor/image-crop-v2.webp": {
+      "original": {
+        "width": 1206,
+        "height": 2622,
+        "bytes": 147358,
+        "sha256": "840e391564588a2536a86e55ec908151a1b2b833b9620c6f00860e4968edd89e"
+      },
+      "input": {
+        "src": "/projects/png-app/constructor/image-crop-v2.webp",
+        "width": 1206,
+        "height": 2622,
+        "sha256": "840e391564588a2536a86e55ec908151a1b2b833b9620c6f00860e4968edd89e"
+      },
+      "quality": 82,
+      "variants": [
+        {
+          "src": "/projects/v2/optimized/png-app-constructor-image-crop-v2-480.webp",
+          "width": 480,
+          "height": 1044,
+          "bytes": 32982
+        },
+        {
+          "src": "/projects/v2/optimized/png-app-constructor-image-crop-v2-804.webp",
+          "width": 804,
+          "height": 1748,
+          "bytes": 59270
+        }
+      ],
+      "fallback": "/projects/v2/optimized/png-app-constructor-image-crop-v2-804.webp",
+      "srcSet": "/projects/v2/optimized/png-app-constructor-image-crop-v2-480.webp 480w, /projects/v2/optimized/png-app-constructor-image-crop-v2-804.webp 804w"
+    },
+    "/projects/png-app/constructor/image-enhance-v2.webp": {
+      "original": {
+        "width": 1206,
+        "height": 2622,
+        "bytes": 139806,
+        "sha256": "a66bf0fdd398c284832839dd616334b06814e666328f200a947b49a83bb2ba79"
+      },
+      "input": {
+        "src": "/projects/png-app/constructor/image-enhance-v2.webp",
+        "width": 1206,
+        "height": 2622,
+        "sha256": "a66bf0fdd398c284832839dd616334b06814e666328f200a947b49a83bb2ba79"
+      },
+      "quality": 82,
+      "variants": [
+        {
+          "src": "/projects/v2/optimized/png-app-constructor-image-enhance-v2-480.webp",
+          "width": 480,
+          "height": 1044,
+          "bytes": 31058
+        },
+        {
+          "src": "/projects/v2/optimized/png-app-constructor-image-enhance-v2-804.webp",
+          "width": 804,
+          "height": 1748,
+          "bytes": 55340
+        }
+      ],
+      "fallback": "/projects/v2/optimized/png-app-constructor-image-enhance-v2-804.webp",
+      "srcSet": "/projects/v2/optimized/png-app-constructor-image-enhance-v2-480.webp 480w, /projects/v2/optimized/png-app-constructor-image-enhance-v2-804.webp 804w"
+    },
+    "/projects/png-app/constructor/preview-trend-export-4.webp": {
+      "original": {
+        "width": 1704,
+        "height": 1704,
+        "bytes": 187710,
+        "sha256": "45b6ce4c7ec735e920b4cfb26cadc1e0c0f2c2b67bbda487b0e9b6e2f048ca12"
+      },
+      "input": {
+        "src": "/projects/png-app/constructor/preview-trend-export-4.webp",
+        "width": 1704,
+        "height": 1704,
+        "sha256": "45b6ce4c7ec735e920b4cfb26cadc1e0c0f2c2b67bbda487b0e9b6e2f048ca12"
+      },
+      "quality": 82,
+      "variants": [
+        {
+          "src": "/projects/v2/optimized/png-app-constructor-preview-640.webp",
+          "width": 640,
+          "height": 640,
+          "bytes": 19628
+        },
+        {
+          "src": "/projects/v2/optimized/png-app-constructor-preview-1200.webp",
+          "width": 1200,
+          "height": 1200,
+          "bytes": 45992
+        }
+      ],
+      "fallback": "/projects/v2/optimized/png-app-constructor-preview-1200.webp",
+      "srcSet": "/projects/v2/optimized/png-app-constructor-preview-640.webp 640w, /projects/v2/optimized/png-app-constructor-preview-1200.webp 1200w"
+    },
+    "/projects/png-app/captures/admin.webp": {
+      "original": {
+        "width": 1586,
+        "height": 992,
+        "bytes": 77510,
+        "sha256": "a5ea473cce1bbcec2c86ed26f5584b17ec20d29a3f6d9d0526e931809959bfbf"
+      },
+      "input": {
+        "src": "/projects/png-app/captures/admin.webp",
+        "width": 1586,
+        "height": 992,
+        "sha256": "a5ea473cce1bbcec2c86ed26f5584b17ec20d29a3f6d9d0526e931809959bfbf"
+      },
+      "quality": 82,
+      "variants": [
+        {
+          "src": "/projects/v2/optimized/png-app-admin-overview-800.webp",
+          "width": 800,
+          "height": 500,
+          "bytes": 20704
+        },
+        {
+          "src": "/projects/v2/optimized/png-app-admin-overview-1200.webp",
+          "width": 1200,
+          "height": 751,
+          "bytes": 34830
+        }
+      ],
+      "fallback": "/projects/v2/optimized/png-app-admin-overview-1200.webp",
+      "srcSet": "/projects/v2/optimized/png-app-admin-overview-800.webp 800w, /projects/v2/optimized/png-app-admin-overview-1200.webp 1200w"
+    },
+    "/projects/png-app/admin/orders.webp": {
+      "original": {
+        "width": 1280,
+        "height": 900,
+        "bytes": 53666,
+        "sha256": "cc831ec03e7184699c9cb849d0db5655dce54d3d855cb3388760ea1eac1afca5"
+      },
+      "input": {
+        "src": "/projects/png-app/admin/orders.webp",
+        "width": 1280,
+        "height": 900,
+        "sha256": "cc831ec03e7184699c9cb849d0db5655dce54d3d855cb3388760ea1eac1afca5"
+      },
+      "quality": 82,
+      "variants": [
+        {
+          "src": "/projects/v2/optimized/png-app-admin-orders-800.webp",
+          "width": 800,
+          "height": 562,
+          "bytes": 16652
+        },
+        {
+          "src": "/projects/v2/optimized/png-app-admin-orders-1200.webp",
+          "width": 1200,
+          "height": 844,
+          "bytes": 28090
+        }
+      ],
+      "fallback": "/projects/v2/optimized/png-app-admin-orders-1200.webp",
+      "srcSet": "/projects/v2/optimized/png-app-admin-orders-800.webp 800w, /projects/v2/optimized/png-app-admin-orders-1200.webp 1200w"
+    },
+    "/projects/png-app/admin/production.webp": {
+      "original": {
+        "width": 1586,
+        "height": 992,
+        "bytes": 92090,
+        "sha256": "6256a74742ed593cbf8b15e42daf7c19de2fa9723907f468c955230322eedb6e"
+      },
+      "input": {
+        "src": "/projects/png-app/admin/production.webp",
+        "width": 1586,
+        "height": 992,
+        "sha256": "6256a74742ed593cbf8b15e42daf7c19de2fa9723907f468c955230322eedb6e"
+      },
+      "quality": 82,
+      "variants": [
+        {
+          "src": "/projects/v2/optimized/png-app-admin-production-800.webp",
+          "width": 800,
+          "height": 500,
+          "bytes": 21170
+        },
+        {
+          "src": "/projects/v2/optimized/png-app-admin-production-1200.webp",
+          "width": 1200,
+          "height": 751,
+          "bytes": 36500
+        }
+      ],
+      "fallback": "/projects/v2/optimized/png-app-admin-production-1200.webp",
+      "srcSet": "/projects/v2/optimized/png-app-admin-production-800.webp 800w, /projects/v2/optimized/png-app-admin-production-1200.webp 1200w"
+    },
+    "/projects/png-app/admin/analytics.webp": {
+      "original": {
+        "width": 1586,
+        "height": 992,
+        "bytes": 92902,
+        "sha256": "df6d804610a8e5a95675b6169aacd0e696cef660af7fc889da7ca80ee528c1f1"
+      },
+      "input": {
+        "src": "/projects/png-app/admin/analytics.webp",
+        "width": 1586,
+        "height": 992,
+        "sha256": "df6d804610a8e5a95675b6169aacd0e696cef660af7fc889da7ca80ee528c1f1"
+      },
+      "quality": 82,
+      "variants": [
+        {
+          "src": "/projects/v2/optimized/png-app-admin-analytics-800.webp",
+          "width": 800,
+          "height": 500,
+          "bytes": 22606
+        },
+        {
+          "src": "/projects/v2/optimized/png-app-admin-analytics-1200.webp",
+          "width": 1200,
+          "height": 751,
+          "bytes": 38948
+        }
+      ],
+      "fallback": "/projects/v2/optimized/png-app-admin-analytics-1200.webp",
+      "srcSet": "/projects/v2/optimized/png-app-admin-analytics-800.webp 800w, /projects/v2/optimized/png-app-admin-analytics-1200.webp 1200w"
+    },
     "/projects/mari/cover-in-development-wide-v2.png": {
       "original": {
         "width": 2172,
@@ -506,9 +890,9 @@
   },
   "derived": {},
   "totals": {
-    "originalBytes": 26491258,
-    "fallbackBytes": 2002964,
-    "generatedBytes": 3753434,
-    "fallbackReductionPercent": 92.4
+    "originalBytes": 27982574,
+    "fallbackBytes": 2551046,
+    "generatedBytes": 4664882,
+    "fallbackReductionPercent": 90.9
   }
 }
