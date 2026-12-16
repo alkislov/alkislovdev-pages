@@ -1,7 +1,7 @@
 {
   "/projects/v2/portrait-white-soft-blue.png": {
     "fallback": "/projects/v2/optimized/portrait-white-soft-blue-941.webp",
-    "srcSet": "/projects/v2/optimized/portrait-white-soft-blue-96.webp 96w, /projects/v2/optimized/portrait-white-soft-blue-480.webp 480w, /projects/v2/optimized/portrait-white-soft-blue-941.webp 941w"
+    "srcSet": "/projects/v2/optimized/portrait-white-soft-blue-96.webp 96w, /projects/v2/optimized/portrait-white-soft-blue-160.webp 160w, /projects/v2/optimized/portrait-white-soft-blue-480.webp 480w, /projects/v2/optimized/portrait-white-soft-blue-941.webp 941w"
   },
   "/projects/v2/portrait-white-extended-blue.png": {
     "fallback": "/projects/v2/optimized/portrait-white-extended-blue-701.webp",
@@ -162,5 +162,45 @@
   "/projects/png-app/admin/analytics.webp": {
     "fallback": "/projects/v2/optimized/png-app-admin-analytics-1200.webp",
     "srcSet": "/projects/v2/optimized/png-app-admin-analytics-800.webp 800w, /projects/v2/optimized/png-app-admin-analytics-1200.webp 1200w"
+  },
+  "/projects/vyshe-vseh/studio/basketball-court-wide-v2.webp": {
+    "fallback": "/projects/v2/optimized/vyshe-vseh-court-wide-1586.webp",
+    "srcSet": "/projects/v2/optimized/vyshe-vseh-court-wide-480.webp 480w, /projects/v2/optimized/vyshe-vseh-court-wide-800.webp 800w, /projects/v2/optimized/vyshe-vseh-court-wide-1200.webp 1200w, /projects/v2/optimized/vyshe-vseh-court-wide-1586.webp 1586w"
+  },
+  "/projects/vyshe-vseh/studio/basketball-court-mobile-v2.webp": {
+    "fallback": "/projects/v2/optimized/vyshe-vseh-court-mobile-1254.webp",
+    "srcSet": "/projects/v2/optimized/vyshe-vseh-court-mobile-480.webp 480w, /projects/v2/optimized/vyshe-vseh-court-mobile-720.webp 720w, /projects/v2/optimized/vyshe-vseh-court-mobile-1000.webp 1000w, /projects/v2/optimized/vyshe-vseh-court-mobile-1254.webp 1254w"
+  },
+  "/projects/screens/loot-player-home-20261013.jpg": {
+    "fallback": "/projects/v2/optimized/loot-player-home-1200.webp",
+    "srcSet": "/projects/v2/optimized/loot-player-home-480.webp 480w, /projects/v2/optimized/loot-player-home-800.webp 800w, /projects/v2/optimized/loot-player-home-1200.webp 1200w"
+  },
+  "/projects/screens/loot-player-map-20261013.jpg": {
+    "fallback": "/projects/v2/optimized/loot-player-map-1200.webp",
+    "srcSet": "/projects/v2/optimized/loot-player-map-480.webp 480w, /projects/v2/optimized/loot-player-map-800.webp 800w, /projects/v2/optimized/loot-player-map-1200.webp 1200w"
+  },
+  "/projects/screens/loot-player-clubs-20261013.jpg": {
+    "fallback": "/projects/v2/optimized/loot-player-clubs-1200.webp",
+    "srcSet": "/projects/v2/optimized/loot-player-clubs-480.webp 480w, /projects/v2/optimized/loot-player-clubs-800.webp 800w, /projects/v2/optimized/loot-player-clubs-1200.webp 1200w"
+  },
+  "/projects/screens/loot-player-missions-20261013.jpg": {
+    "fallback": "/projects/v2/optimized/loot-player-missions-1200.webp",
+    "srcSet": "/projects/v2/optimized/loot-player-missions-480.webp 480w, /projects/v2/optimized/loot-player-missions-800.webp 800w, /projects/v2/optimized/loot-player-missions-1200.webp 1200w"
+  },
+  "/projects/screens/loot-player-app-20261013.jpg": {
+    "fallback": "/projects/v2/optimized/loot-player-app-1200.webp",
+    "srcSet": "/projects/v2/optimized/loot-player-app-480.webp 480w, /projects/v2/optimized/loot-player-app-800.webp 800w, /projects/v2/optimized/loot-player-app-1200.webp 1200w"
+  },
+  "/projects/screens/loot-owner-marketing-20261013.jpg": {
+    "fallback": "/projects/v2/optimized/loot-owner-marketing-1200.webp",
+    "srcSet": "/projects/v2/optimized/loot-owner-marketing-480.webp 480w, /projects/v2/optimized/loot-owner-marketing-800.webp 800w, /projects/v2/optimized/loot-owner-marketing-1200.webp 1200w"
+  },
+  "/projects/screens/loot-owner-smm-20261013.jpg": {
+    "fallback": "/projects/v2/optimized/loot-owner-smm-1200.webp",
+    "srcSet": "/projects/v2/optimized/loot-owner-smm-480.webp 480w, /projects/v2/optimized/loot-owner-smm-800.webp 800w, /projects/v2/optimized/loot-owner-smm-1200.webp 1200w"
+  },
+  "/projects/brands/png-round.png": {
+    "fallback": "/projects/v2/optimized/png-round-160.webp",
+    "srcSet": "/projects/v2/optimized/png-round-96.webp 96w, /projects/v2/optimized/png-round-160.webp 160w"
   }
 }

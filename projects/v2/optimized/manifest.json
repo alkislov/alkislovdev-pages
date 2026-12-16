@@ -24,6 +24,12 @@
           "bytes": 4050
         },
         {
+          "src": "/projects/v2/optimized/portrait-white-soft-blue-160.webp",
+          "width": 160,
+          "height": 284,
+          "bytes": 8882
+        },
+        {
           "src": "/projects/v2/optimized/portrait-white-soft-blue-480.webp",
           "width": 480,
           "height": 853,
@@ -37,7 +43,7 @@
         }
       ],
       "fallback": "/projects/v2/optimized/portrait-white-soft-blue-941.webp",
-      "srcSet": "/projects/v2/optimized/portrait-white-soft-blue-96.webp 96w, /projects/v2/optimized/portrait-white-soft-blue-480.webp 480w, /projects/v2/optimized/portrait-white-soft-blue-941.webp 941w"
+      "srcSet": "/projects/v2/optimized/portrait-white-soft-blue-96.webp 96w, /projects/v2/optimized/portrait-white-soft-blue-160.webp 160w, /projects/v2/optimized/portrait-white-soft-blue-480.webp 480w, /projects/v2/optimized/portrait-white-soft-blue-941.webp 941w"
     },
     "/projects/v2/portrait-white-extended-blue.png": {
       "original": {
@@ -762,6 +768,382 @@
       "fallback": "/projects/v2/optimized/png-app-admin-analytics-1200.webp",
       "srcSet": "/projects/v2/optimized/png-app-admin-analytics-800.webp 800w, /projects/v2/optimized/png-app-admin-analytics-1200.webp 1200w"
     },
+    "/projects/vyshe-vseh/studio/basketball-court-wide-v2.webp": {
+      "original": {
+        "width": 1586,
+        "height": 992,
+        "bytes": 266784,
+        "sha256": "934a3aa4c9b4248abc13a166e5c204bae31ba9c4626f345dcc28ec5fc08c9910"
+      },
+      "input": {
+        "src": "/projects/vyshe-vseh/studio/basketball-court-wide-v2.webp",
+        "width": 1586,
+        "height": 992,
+        "sha256": "934a3aa4c9b4248abc13a166e5c204bae31ba9c4626f345dcc28ec5fc08c9910"
+      },
+      "quality": 78,
+      "variants": [
+        {
+          "src": "/projects/v2/optimized/vyshe-vseh-court-wide-480.webp",
+          "width": 480,
+          "height": 300,
+          "bytes": 15290
+        },
+        {
+          "src": "/projects/v2/optimized/vyshe-vseh-court-wide-800.webp",
+          "width": 800,
+          "height": 500,
+          "bytes": 33760
+        },
+        {
+          "src": "/projects/v2/optimized/vyshe-vseh-court-wide-1200.webp",
+          "width": 1200,
+          "height": 751,
+          "bytes": 60022
+        },
+        {
+          "src": "/projects/v2/optimized/vyshe-vseh-court-wide-1586.webp",
+          "width": 1586,
+          "height": 992,
+          "bytes": 96944
+        }
+      ],
+      "fallback": "/projects/v2/optimized/vyshe-vseh-court-wide-1586.webp",
+      "srcSet": "/projects/v2/optimized/vyshe-vseh-court-wide-480.webp 480w, /projects/v2/optimized/vyshe-vseh-court-wide-800.webp 800w, /projects/v2/optimized/vyshe-vseh-court-wide-1200.webp 1200w, /projects/v2/optimized/vyshe-vseh-court-wide-1586.webp 1586w"
+    },
+    "/projects/vyshe-vseh/studio/basketball-court-mobile-v2.webp": {
+      "original": {
+        "width": 1254,
+        "height": 1254,
+        "bytes": 289830,
+        "sha256": "011ca48f59dcfd96833cc8f58f90bd18575a9f904eb5b181e669ace722807d7c"
+      },
+      "input": {
+        "src": "/projects/vyshe-vseh/studio/basketball-court-mobile-v2.webp",
+        "width": 1254,
+        "height": 1254,
+        "sha256": "011ca48f59dcfd96833cc8f58f90bd18575a9f904eb5b181e669ace722807d7c"
+      },
+      "quality": 76,
+      "variants": [
+        {
+          "src": "/projects/v2/optimized/vyshe-vseh-court-mobile-480.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 22144
+        },
+        {
+          "src": "/projects/v2/optimized/vyshe-vseh-court-mobile-720.webp",
+          "width": 720,
+          "height": 720,
+          "bytes": 40396
+        },
+        {
+          "src": "/projects/v2/optimized/vyshe-vseh-court-mobile-1000.webp",
+          "width": 1000,
+          "height": 1000,
+          "bytes": 64992
+        },
+        {
+          "src": "/projects/v2/optimized/vyshe-vseh-court-mobile-1254.webp",
+          "width": 1254,
+          "height": 1254,
+          "bytes": 98602
+        }
+      ],
+      "fallback": "/projects/v2/optimized/vyshe-vseh-court-mobile-1254.webp",
+      "srcSet": "/projects/v2/optimized/vyshe-vseh-court-mobile-480.webp 480w, /projects/v2/optimized/vyshe-vseh-court-mobile-720.webp 720w, /projects/v2/optimized/vyshe-vseh-court-mobile-1000.webp 1000w, /projects/v2/optimized/vyshe-vseh-court-mobile-1254.webp 1254w"
+    },
+    "/projects/screens/loot-player-home-20261013.jpg": {
+      "original": {
+        "width": 1912,
+        "height": 974,
+        "bytes": 160405,
+        "sha256": "3a3d21e127a509c15a1126888ea81463ce336595c5e8b6513a0a3f1a10326381"
+      },
+      "input": {
+        "src": "/projects/screens/loot-player-home-20261013.jpg",
+        "width": 1912,
+        "height": 974,
+        "sha256": "3a3d21e127a509c15a1126888ea81463ce336595c5e8b6513a0a3f1a10326381"
+      },
+      "quality": 82,
+      "variants": [
+        {
+          "src": "/projects/v2/optimized/loot-player-home-480.webp",
+          "width": 480,
+          "height": 245,
+          "bytes": 13002
+        },
+        {
+          "src": "/projects/v2/optimized/loot-player-home-800.webp",
+          "width": 800,
+          "height": 408,
+          "bytes": 25566
+        },
+        {
+          "src": "/projects/v2/optimized/loot-player-home-1200.webp",
+          "width": 1200,
+          "height": 611,
+          "bytes": 42862
+        }
+      ],
+      "fallback": "/projects/v2/optimized/loot-player-home-1200.webp",
+      "srcSet": "/projects/v2/optimized/loot-player-home-480.webp 480w, /projects/v2/optimized/loot-player-home-800.webp 800w, /projects/v2/optimized/loot-player-home-1200.webp 1200w"
+    },
+    "/projects/screens/loot-player-map-20261013.jpg": {
+      "original": {
+        "width": 1480,
+        "height": 787,
+        "bytes": 109337,
+        "sha256": "a76ec94dcdab851238158b7e754bc19ac3e049c6533fc5c2f4a986e829b40fc7"
+      },
+      "input": {
+        "src": "/projects/screens/loot-player-map-20261013.jpg",
+        "width": 1480,
+        "height": 787,
+        "sha256": "a76ec94dcdab851238158b7e754bc19ac3e049c6533fc5c2f4a986e829b40fc7"
+      },
+      "quality": 82,
+      "variants": [
+        {
+          "src": "/projects/v2/optimized/loot-player-map-480.webp",
+          "width": 480,
+          "height": 255,
+          "bytes": 10750
+        },
+        {
+          "src": "/projects/v2/optimized/loot-player-map-800.webp",
+          "width": 800,
+          "height": 425,
+          "bytes": 25024
+        },
+        {
+          "src": "/projects/v2/optimized/loot-player-map-1200.webp",
+          "width": 1200,
+          "height": 638,
+          "bytes": 45278
+        }
+      ],
+      "fallback": "/projects/v2/optimized/loot-player-map-1200.webp",
+      "srcSet": "/projects/v2/optimized/loot-player-map-480.webp 480w, /projects/v2/optimized/loot-player-map-800.webp 800w, /projects/v2/optimized/loot-player-map-1200.webp 1200w"
+    },
+    "/projects/screens/loot-player-clubs-20261013.jpg": {
+      "original": {
+        "width": 1480,
+        "height": 900,
+        "bytes": 95777,
+        "sha256": "12c7c92b6a872d0907d1517d0c0201b094d15030092bb0618072c2593e55011a"
+      },
+      "input": {
+        "src": "/projects/screens/loot-player-clubs-20261013.jpg",
+        "width": 1480,
+        "height": 900,
+        "sha256": "12c7c92b6a872d0907d1517d0c0201b094d15030092bb0618072c2593e55011a"
+      },
+      "quality": 82,
+      "variants": [
+        {
+          "src": "/projects/v2/optimized/loot-player-clubs-480.webp",
+          "width": 480,
+          "height": 292,
+          "bytes": 10022
+        },
+        {
+          "src": "/projects/v2/optimized/loot-player-clubs-800.webp",
+          "width": 800,
+          "height": 486,
+          "bytes": 20002
+        },
+        {
+          "src": "/projects/v2/optimized/loot-player-clubs-1200.webp",
+          "width": 1200,
+          "height": 730,
+          "bytes": 33524
+        }
+      ],
+      "fallback": "/projects/v2/optimized/loot-player-clubs-1200.webp",
+      "srcSet": "/projects/v2/optimized/loot-player-clubs-480.webp 480w, /projects/v2/optimized/loot-player-clubs-800.webp 800w, /projects/v2/optimized/loot-player-clubs-1200.webp 1200w"
+    },
+    "/projects/screens/loot-player-missions-20261013.jpg": {
+      "original": {
+        "width": 1480,
+        "height": 942,
+        "bytes": 184525,
+        "sha256": "2a0a53785e4e7be0c5daa22ca223ae07a825fbeafb68737fdf97db8b4638e5d3"
+      },
+      "input": {
+        "src": "/projects/screens/loot-player-missions-20261013.jpg",
+        "width": 1480,
+        "height": 942,
+        "sha256": "2a0a53785e4e7be0c5daa22ca223ae07a825fbeafb68737fdf97db8b4638e5d3"
+      },
+      "quality": 82,
+      "variants": [
+        {
+          "src": "/projects/v2/optimized/loot-player-missions-480.webp",
+          "width": 480,
+          "height": 306,
+          "bytes": 23640
+        },
+        {
+          "src": "/projects/v2/optimized/loot-player-missions-800.webp",
+          "width": 800,
+          "height": 509,
+          "bytes": 48850
+        },
+        {
+          "src": "/projects/v2/optimized/loot-player-missions-1200.webp",
+          "width": 1200,
+          "height": 764,
+          "bytes": 85652
+        }
+      ],
+      "fallback": "/projects/v2/optimized/loot-player-missions-1200.webp",
+      "srcSet": "/projects/v2/optimized/loot-player-missions-480.webp 480w, /projects/v2/optimized/loot-player-missions-800.webp 800w, /projects/v2/optimized/loot-player-missions-1200.webp 1200w"
+    },
+    "/projects/screens/loot-player-app-20261013.jpg": {
+      "original": {
+        "width": 1480,
+        "height": 714,
+        "bytes": 67963,
+        "sha256": "09e23f8338ac3968ab826f6b026a93d87bff7f48aed78e8fb4d5fb23fc9c000c"
+      },
+      "input": {
+        "src": "/projects/screens/loot-player-app-20261013.jpg",
+        "width": 1480,
+        "height": 714,
+        "sha256": "09e23f8338ac3968ab826f6b026a93d87bff7f48aed78e8fb4d5fb23fc9c000c"
+      },
+      "quality": 82,
+      "variants": [
+        {
+          "src": "/projects/v2/optimized/loot-player-app-480.webp",
+          "width": 480,
+          "height": 232,
+          "bytes": 7004
+        },
+        {
+          "src": "/projects/v2/optimized/loot-player-app-800.webp",
+          "width": 800,
+          "height": 386,
+          "bytes": 13978
+        },
+        {
+          "src": "/projects/v2/optimized/loot-player-app-1200.webp",
+          "width": 1200,
+          "height": 579,
+          "bytes": 24146
+        }
+      ],
+      "fallback": "/projects/v2/optimized/loot-player-app-1200.webp",
+      "srcSet": "/projects/v2/optimized/loot-player-app-480.webp 480w, /projects/v2/optimized/loot-player-app-800.webp 800w, /projects/v2/optimized/loot-player-app-1200.webp 1200w"
+    },
+    "/projects/screens/loot-owner-marketing-20261013.jpg": {
+      "original": {
+        "width": 1912,
+        "height": 982,
+        "bytes": 156483,
+        "sha256": "46e2c3cac4c84c93f784460295a29ff484b44e96be35f847dd3701ae621168fc"
+      },
+      "input": {
+        "src": "/projects/screens/loot-owner-marketing-20261013.jpg",
+        "width": 1912,
+        "height": 982,
+        "sha256": "46e2c3cac4c84c93f784460295a29ff484b44e96be35f847dd3701ae621168fc"
+      },
+      "quality": 82,
+      "variants": [
+        {
+          "src": "/projects/v2/optimized/loot-owner-marketing-480.webp",
+          "width": 480,
+          "height": 247,
+          "bytes": 12718
+        },
+        {
+          "src": "/projects/v2/optimized/loot-owner-marketing-800.webp",
+          "width": 800,
+          "height": 411,
+          "bytes": 24664
+        },
+        {
+          "src": "/projects/v2/optimized/loot-owner-marketing-1200.webp",
+          "width": 1200,
+          "height": 616,
+          "bytes": 40052
+        }
+      ],
+      "fallback": "/projects/v2/optimized/loot-owner-marketing-1200.webp",
+      "srcSet": "/projects/v2/optimized/loot-owner-marketing-480.webp 480w, /projects/v2/optimized/loot-owner-marketing-800.webp 800w, /projects/v2/optimized/loot-owner-marketing-1200.webp 1200w"
+    },
+    "/projects/screens/loot-owner-smm-20261013.jpg": {
+      "original": {
+        "width": 1480,
+        "height": 811,
+        "bytes": 73795,
+        "sha256": "4430bfab2c40e8d64814c7c6c8d81c38945b202859ca9983cb0425600adc13b4"
+      },
+      "input": {
+        "src": "/projects/screens/loot-owner-smm-20261013.jpg",
+        "width": 1480,
+        "height": 811,
+        "sha256": "4430bfab2c40e8d64814c7c6c8d81c38945b202859ca9983cb0425600adc13b4"
+      },
+      "quality": 82,
+      "variants": [
+        {
+          "src": "/projects/v2/optimized/loot-owner-smm-480.webp",
+          "width": 480,
+          "height": 263,
+          "bytes": 7630
+        },
+        {
+          "src": "/projects/v2/optimized/loot-owner-smm-800.webp",
+          "width": 800,
+          "height": 438,
+          "bytes": 15082
+        },
+        {
+          "src": "/projects/v2/optimized/loot-owner-smm-1200.webp",
+          "width": 1200,
+          "height": 658,
+          "bytes": 24942
+        }
+      ],
+      "fallback": "/projects/v2/optimized/loot-owner-smm-1200.webp",
+      "srcSet": "/projects/v2/optimized/loot-owner-smm-480.webp 480w, /projects/v2/optimized/loot-owner-smm-800.webp 800w, /projects/v2/optimized/loot-owner-smm-1200.webp 1200w"
+    },
+    "/projects/brands/png-round.png": {
+      "original": {
+        "width": 312,
+        "height": 312,
+        "bytes": 55791,
+        "sha256": "9a96c502bef6c1de0cf2b84003c72ab48c6da8c939f775dbf11bf3e9ffc04820"
+      },
+      "input": {
+        "src": "/projects/brands/png-round.png",
+        "width": 312,
+        "height": 312,
+        "sha256": "9a96c502bef6c1de0cf2b84003c72ab48c6da8c939f775dbf11bf3e9ffc04820"
+      },
+      "quality": 90,
+      "variants": [
+        {
+          "src": "/projects/v2/optimized/png-round-96.webp",
+          "width": 96,
+          "height": 96,
+          "bytes": 5706
+        },
+        {
+          "src": "/projects/v2/optimized/png-round-160.webp",
+          "width": 160,
+          "height": 160,
+          "bytes": 10760
+        }
+      ],
+      "fallback": "/projects/v2/optimized/png-round-160.webp",
+      "srcSet": "/projects/v2/optimized/png-round-96.webp 96w, /projects/v2/optimized/png-round-160.webp 160w"
+    },
     "/projects/mari/cover-in-development-wide-v2.png": {
       "original": {
         "width": 2172,
@@ -896,9 +1278,9 @@
   },
   "derived": {},
   "totals": {
-    "originalBytes": 27982574,
-    "fallbackBytes": 2551046,
-    "generatedBytes": 4668932,
-    "fallbackReductionPercent": 90.9
+    "originalBytes": 29443264,
+    "fallbackBytes": 3053808,
+    "generatedBytes": 5680818,
+    "fallbackReductionPercent": 89.6
   }
 }
